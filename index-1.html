@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sainik Inter College, KDC Road, Near Jute Farm, Bahraich, Uttar Pradesh 271801. Classes VI to XII. UP Board and CBSE.">
+<meta name="theme-color" content="#111111">
+<title>Sainik Inter College | Bahraich</title>
+<style>
+:root{--black:#101010;--ink:#171717;--gray:#666;--soft:#f5f6f5;--white:#fff;--line:#e5e6e4;--accent:#1769aa}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--black);background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:850}
+.brand img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 2px 10px #0002}
+.brand small{display:block;font-size:10px;color:var(--gray);font-weight:650}
+nav{display:flex;gap:21px;font-size:14px;font-weight:700}
+nav a:hover{color:var(--accent)}
+.menu{display:none;background:none;border:0;font-size:28px}
+.hero{background:linear-gradient(135deg,#101010,#242424 58%,#0c0c0c);color:#fff;padding:76px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}
+.badge{display:inline-block;border:1px solid #555;border-radius:999px;padding:7px 13px;font-size:11px;margin-bottom:19px;color:#ddd;letter-spacing:.4px}
+h1{font-size:clamp(40px,7vw,76px);line-height:.99;letter-spacing:-3px}
+.hero p{color:#d0d0d0;max-width:650px;margin:23px 0;font-size:17px}
+.btn{display:inline-block;padding:13px 19px;border-radius:12px;font-weight:800;margin:5px 7px 0 0}
+.btn-light{background:#fff;color:#111}.btn-outline{border:1px solid #666;color:#fff}
+.hero-card{border:1px solid #444;background:#191919;border-radius:24px;padding:25px;box-shadow:0 18px 55px #0006}
+.hero-logo{width:125px;height:125px;border-radius:50%;object-fit:cover;display:block;margin-bottom:20px;border:3px solid #fff}
+.hero-card .big{font-size:36px;font-weight:900}.hero-card p{margin:2px 0 15px;font-size:13px}
+section{padding:76px 0}
+.about{background:var(--soft)}
+.section-head{display:flex;justify-content:space-between;gap:25px;align-items:end;margin-bottom:34px}
+.kicker{text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:850;color:var(--gray)}
+h2{font-size:clamp(30px,5vw,48px);letter-spacing:-1.7px;line-height:1.05}
+.section-head>p{max-width:470px;color:var(--gray)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{border:1px solid var(--line);border-radius:20px;padding:27px;background:#fff}
+.card h3{margin-bottom:9px;font-size:20px}.muted{color:var(--gray)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.stat{background:#111;color:#fff;border-radius:18px;padding:20px}.stat strong{font-size:27px;display:block}.stat span{font-size:12px;color:#ccc}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.feature{padding:24px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.icon{font-size:28px;margin-bottom:12px}
+.photo-gallery{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:13px}
+.gallery-photo{width:100%;height:245px;object-fit:cover;border-radius:19px;display:block;border:1px solid var(--line)}
+.gallery-photo:first-child{height:505px;grid-row:span 2}
+.notice{display:flex;gap:15px;padding:18px 0;border-bottom:1px solid var(--line)}
+.date{min-width:60px;text-align:center;border:1px solid #111;border-radius:12px;padding:7px;height:max-content;font-size:10px;font-weight:850}
+.contact{background:#111;color:#fff}.contact .muted{color:#bbb}.contact .card{background:#191919;border-color:#333}
+.phone-list{display:grid;gap:10px;margin-top:16px}
+.phone{display:inline-flex;align-items:center;gap:10px;padding:12px 14px;background:#222;border:1px solid #3c3c3c;border-radius:12px}
+.phone:hover{background:#2a2a2a}
+footer{background:#080808;color:#aaa;padding:28px 0;font-size:13px}
+.footer{display:flex;justify-content:space-between;gap:20px}
+.facility-note{font-size:12px;color:#777;margin-top:16px}
+@media(max-width:800px){
+ nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:17px 4%;border-bottom:1px solid var(--line);flex-direction:column;gap:13px}
+ nav.open{display:flex}.menu{display:block}
+ .hero{padding:60px 0}.hero-grid,.grid-2{grid-template-columns:1fr}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .features{grid-template-columns:1fr 1fr}
+ .photo-gallery{grid-template-columns:1fr 1fr}
+ .gallery-photo:first-child{height:245px;grid-row:auto;grid-column:span 2}
+ .section-head{display:block}.section-head>p{margin-top:14px}
+}
+@media(max-width:520px){
+ h1{letter-spacing:-2px}.hero p{font-size:15px}section{padding:57px 0}
+ .features,.photo-gallery{grid-template-columns:1fr}
+ .gallery-photo:first-child{grid-column:auto}
+ .stats{grid-template-columns:1fr 1fr}.stat strong{font-size:22px}
+ .footer{display:block}.footer p{margin-top:8px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="brand" href="#home">
+   <img src="assets/school-logo.jpg" alt="Sainik Inter College logo">
+   <span>Sainik Inter College<small>Bahraich, Uttar Pradesh</small></span>
+  </a>
+  <button class="menu" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  <nav>
+   <a href="#about">About</a><a href="#academics">Academics</a><a href="#facilities">Facilities</a><a href="#notices">Notices</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <span class="badge">CLASSES VI–XII • UP BOARD &amp; CBSE</span>
+   <h1>Learning with discipline. Growing with purpose.</h1>
+   <p>Welcome to Sainik Inter College, Bahraich — a school community focused on learning, character, discipline and a strong foundation for the future.</p>
+   <a class="btn btn-light" href="#about">Explore School</a>
+   <a class="btn btn-outline" href="#contact">Contact Us</a>
+  </div>
+  <div class="hero-card">
+   <img class="hero-logo" src="assets/school-logo.jpg" alt="School logo">
+   <div class="big">VI–XII</div><p>Classes offered</p>
+   <div class="big">UP • CBSE</div><p>Boards</p>
+   <div class="big">Bahraich</div><p>Uttar Pradesh</p>
+  </div>
+ </div>
+</section>
+
+<section id="about" class="about">
+ <div class="container">
+  <div class="section-head"><div><div class="kicker">About us</div><h2>A place to learn, lead and belong.</h2></div><p>Sainik Inter College is located on KDC Road near Jute Farm, Bahraich. The website is designed as a modern, mobile-first school portal.</p></div>
+  <div class="grid-2">
+   <div class="card"><h3>Our School</h3><p class="muted">Sainik Inter College serves students from Class VI through Class XII. The school represents both UP Board and CBSE pathways.</p></div>
+   <div class="card"><h3>Principal's Message</h3><p class="muted">“Education is not only about academic success; it is about developing discipline, confidence, responsibility and respect for others.”</p><p style="margin-top:12px;font-weight:800">— Vivek Sharma, Principal</p></div>
+  </div>
+  <div class="stats"><div class="stat"><strong>VI–XII</strong><span>Classes</span></div><div class="stat"><strong>2</strong><span>Boards</span></div><div class="stat"><strong>271801</strong><span>PIN code</span></div><div class="stat"><strong>Bahraich</strong><span>District</span></div></div>
+ </div>
+</section>
+
+<section id="academics">
+ <div class="container">
+  <div class="section-head"><div><div class="kicker">Academics</div><h2>Strong foundations for the next step.</h2></div><p>Academic information can be expanded with the school's official subjects, streams, timetable and examination details.</p></div>
+  <div class="features">
+   <div class="feature"><div class="icon">📚</div><h3>Middle School</h3><p class="muted">Classes VI–VIII with a balanced foundation across core subjects.</p></div>
+   <div class="feature"><div class="icon">🧪</div><h3>Secondary</h3><p class="muted">Classes IX–X with focused preparation and practical learning.</p></div>
+   <div class="feature"><div class="icon">🎓</div><h3>Senior Secondary</h3><p class="muted">Classes XI–XII with academic and career-focused preparation.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="facilities" class="about">
+ <div class="container">
+  <div class="section-head"><div><div class="kicker">Campus facilities</div><h2>Learning beyond the classroom.</h2></div><p>These facility categories are included as a visual sample. Confirm the exact facilities with the school before publishing them as official.</p></div>
+  <div class="features">
+   <div class="feature"><div class="icon">🔬</div><h3>Science Lab</h3><p class="muted">Practical science learning and experiments.</p></div>
+   <div class="feature"><div class="icon">💻</div><h3>Computer Lab</h3><p class="muted">Computer and digital learning environment.</p></div>
+   <div class="feature"><div class="icon">📖</div><h3>Library</h3><p class="muted">Reading, study and reference resources.</p></div>
+   <div class="feature"><div class="icon">🏃</div><h3>Play Ground</h3><p class="muted">Space for sports, activity and teamwork.</p></div>
+   <div class="feature"><div class="icon">🖥️</div><h3>Smart Class</h3><p class="muted">Technology-supported classroom learning.</p></div>
+   <div class="feature"><div class="icon">🎭</div><h3>Activities</h3><p class="muted">Cultural and co-curricular opportunities.</p></div>
+  </div>
+  <p class="facility-note">Facility photographs can be added here after the school provides approved images.</p>
+ </div>
+</section>
+
+<section id="notices">
+ <div class="container">
+  <div class="section-head"><div><div class="kicker">Notice board</div><h2>Latest updates.</h2></div><p>Official notices can be published here after approval by the school.</p></div>
+  <div class="card">
+   <div class="notice"><div class="date">INFO</div><div><h3>School Information</h3><p class="muted">School office contact details are available below.</p></div></div>
+   <div class="notice"><div class="date">ADMISSION</div><div><h3>Admissions &amp; Enquiries</h3><p class="muted">Official admission dates and requirements will be published here.</p></div></div>
+   <div class="notice"><div class="date">EVENT</div><div><h3>Events &amp; Achievements</h3><p class="muted">Upcoming school events and student achievements can be added here.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="gallery" class="about">
+ <div class="container">
+  <div class="section-head"><div><div class="kicker">Gallery</div><h2>School moments.</h2></div><p>Two supplied school photographs have been enhanced and added to the website.</p></div>
+  <div class="photo-gallery">
+   <img class="gallery-photo" src="assets/school-photo-1.jpg" alt="Sainik Inter College school achievement event">
+   <img class="gallery-photo" src="assets/school-photo-2.jpg" alt="Sainik Inter College students and teachers">
+   <div class="feature"><div class="icon">🔬</div><h3>Science Lab</h3><p class="muted">Photo can be added when supplied by the school.</p></div>
+   <div class="feature"><div class="icon">💻</div><h3>Computer Lab</h3><p class="muted">Photo can be added when supplied by the school.</p></div>
+   <div class="feature"><div class="icon">📖</div><h3>Library</h3><p class="muted">Photo can be added when supplied by the school.</p></div>
+   <div class="feature"><div class="icon">🏃</div><h3>Play Ground</h3><p class="muted">Photo can be added when supplied by the school.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="container">
+  <div class="section-head"><div><div class="kicker" style="color:#aaa">Contact</div><h2>Come and meet us.</h2></div><p class="muted">For school enquiries, use the contact numbers below.</p></div>
+  <div class="grid-2">
+   <div class="card">
+    <h3>School Address</h3>
+    <p class="muted">KDC Road, Near Jute Farm,<br>Bahraich – 271801,<br>Uttar Pradesh, India</p>
+    <div class="phone-list">
+      <a class="phone" href="tel:9598982001">📞 9598982001</a>
+      <a class="phone" href="tel:9839367050">📞 9839367050</a>
+    </div>
+   </div>
+   <div class="card">
+    <h3>School Details</h3>
+    <p class="muted"><strong style="color:#fff">Principal:</strong> Vivek Sharma</p>
+    <p class="muted"><strong style="color:#fff">Classes:</strong> VI–XII</p>
+    <p class="muted"><strong style="color:#fff">Boards:</strong> UP Board &amp; CBSE</p>
+    <p class="muted"><strong style="color:#fff">PIN:</strong> 271801</p>
+    <a class="btn btn-light" style="margin-top:18px" href="https://www.google.com/maps/search/?api=1&query=KDC+Road+Near+Jute+Farm+Bahraich+Uttar+Pradesh+271801" target="_blank" rel="noopener">Open Location</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="container footer"><strong>Sainik Inter College</strong><p>© <span id="year"></span> Sainik Inter College • Bahraich, Uttar Pradesh</p></div></footer>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>document.querySelector("nav").classList.remove("open")));
+</script>
+</body>
+</html>
